@@ -130,6 +130,8 @@ Test-NetConnection 192.0.2.30 -Port 1514
 
 ## 6. ยืนยันเส้นทางจาก Windows จริง
 
+> สำหรับการปิด gap end-to-end แบบย่อ (DC01 + WAZUH เท่านั้น) ดู runbook เฉพาะ [docs/live-run.md](docs/live-run.md) ที่ไล่ตั้งแต่สร้าง VM จนอัปเดตรายงาน
+
 1. เมื่อ DC01 Active และติดตั้งกฎแล้ว รัน `D:\setup\Invoke-LiveProbe.ps1` บน DC01 สคริปต์สร้างบัญชี disabled ชื่อใหม่ 1 ราย และบันทึก XML ใน `C:\PurpleAD-Evidence` จด UTC, target และ record ที่คืนมา
 2. ใน Wazuh Dashboard เปิด Discover เลือก `wazuh-alerts-*` ตั้งช่วงเวลารอบนั้น ใช้ DQL `rule.id: "110108" AND agent.name: "DC01"` แล้วกรอง target หรือ record เพิ่ม ตรวจว่ามี agent ID ที่ไม่ใช่ 000
 3. บน WAZUH ใช้ค่าจริงจากข้อแรกแทน RECORD และ ACCOUNT ใน `sudo python3 /mnt/lab/export-live.py /var/ossec/logs/alerts/alerts.json RECORD ACCOUNT /tmp/probe-alert.json` ตัว exporter ตรวจ channel, source machine, event ID, record และชื่อบัญชีพร้อมกัน
