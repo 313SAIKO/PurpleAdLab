@@ -8,7 +8,14 @@ foreach ($dir in 'setup','detection','attacks') { Copy-Item -LiteralPath (Join-P
 $dest = New-Item -ItemType Directory (Join-Path $work.FullName 'packages')
 Copy-Item -LiteralPath (Join-Path $root 'evidence\export-live.py') -Destination $work.FullName
 foreach ($name in 'Sysmon64.exe','wazuh-agent.msi','wazuh-agent.deb') {
-    Copy-Item -LiteralPath (Join-Path $Packages $name) -Destination $dest.FullName
+    $src = Join-Path $Packages $name
+    if (Test-Path -LiteralPath $src -PathType Leaf) {
+        Copy-Item -LiteralPath $src -Destination $dest.FullName
+    } elseif ($name -eq 'wazuh-agent.deb') {
+        Write-Warning "ข้าม $name (ไม่พบ) จำเป็นเฉพาะ ATTACKER/Kali ข้ามได้ใน Stage-1 ที่ใช้แค่ Windows"
+    } else {
+        throw "Missing required package: $src"
+    }
 }
 $tool = (Get-Command oscdimg.exe -ErrorAction Stop).Source
 $out = Join-Path $state ("tools-" + $work.Name + '.iso')
