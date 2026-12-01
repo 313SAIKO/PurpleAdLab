@@ -1,5 +1,29 @@
 # Active Directory · โจมตีแล้วตรวจจับ
 
+![SIEM](https://img.shields.io/badge/SIEM-Wazuh%204.14.11-005792)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-7%20sub--techniques-critical)
+![Custom rules](https://img.shields.io/badge/custom%20rules-8-success)
+![Lab](https://img.shields.io/badge/lab-offline%20%2F%20host--only-lightgrey)
+![Data](https://img.shields.io/badge/data-100%25%20synthetic-blueviolet)
+
+> แล็บ **Purple Team** บนโดเมน Active Directory จำลอง — จำลองการโจมตี AD ที่พบบ่อยในองค์กรจริง ส่ง log เข้า **Wazuh SIEM** เขียน custom detection rules เอง map กับ **MITRE ATT&CK** แล้วสรุปตรงๆ ว่ากรณีไหนจับได้/จับไม่ได้พร้อมเหตุผล ข้อมูลสังเคราะห์ทั้งหมด รันบนเครือข่ายปิด
+
+### ไฮไลต์ผลงาน
+
+| ด้าน | ผล |
+|---|---|
+| สถานการณ์โจมตีที่จำลอง | **7** (Recon → Spray → AS-REP → Kerberoast → Lateral → Priv-esc → Persistence) |
+| MITRE ATT&CK ที่ map | **7** sub-techniques |
+| Custom Wazuh rules | **8** (แจ้งเตือนจริง 7 + กฎฐานทำ correlation) |
+| หลักฐาน replay ที่ยืนยัน | **24/24** records ผ่าน — เทียบ rule ID / record ID / alert ID ได้ทุกตัว |
+| จุดเด่น | ระบุ**ตรงๆ** ว่ากรณีไหน detector มองไม่เห็น (เช่น offline crack) พร้อมเหตุผลและทางแก้ ไม่กุผล |
+
+📄 [รายงานฉบับเต็ม (ไทย)](docs/ad-lab.md) · 🏗️ [สถาปัตยกรรม + ผังเครือข่าย](docs/architecture.md) · 🧪 [หลักฐาน JSON](evidence/replay-verified.json) · 🖥️ [runbook รัน VM จริง](docs/live-run.md)
+
+> **ขอบเขตปัจจุบัน (ซื่อสัตย์):** ผลที่ยืนยันแล้วมาจาก replay เข้า Wazuh 4.14.11 จริง (decoder + rules จริง) ส่วนการรันบน Windows VM ผ่าน agent แบบ end-to-end ยังเป็นงานถัดไป ดู [docs/live-run.md](docs/live-run.md)
+
+---
+
 ผลงานด้าน Detection Engineering สำหรับโดเมนจำลอง `corp.test` ผู้ตรวจพอร์ตสามารถเปิด [รายงานภาษาไทย](docs/ad-lab.md) แล้วเทียบ rule ID, Windows record ID และ Wazuh alert ID กับ [หลักฐาน JSON](evidence/replay-verified.json) และ [ภาพ Dashboard](evidence/replay-dashboard.png) ได้ทันที
 
 **ผลที่ทำแล้ว** Wazuh 4.14.11 ประมวลผล EventChannel สังเคราะห์ 24 รายการจาก 7 สถานการณ์ ได้ custom alert 7 รายการ และผ่านเกณฑ์ทั้ง 24 รายการ มี 8 custom rules รวมกฎฐานสำหรับ correlation เครื่อง Windows VM ยังไม่ได้รัน การเดารหัสผ่าน การถอด ticket และการยึดบัญชีใช้การทดสอบสัญญาณที่ detector มองเห็น รายละเอียด IOC และข้อจำกัดอยู่ในรายงาน
