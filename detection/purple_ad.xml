@@ -1,0 +1,69 @@
+<group name="purple_ad_lab,">
+  <rule id="110101" level="6">
+    <if_sid>61603</if_sid>
+    <field name="win.eventdata.image" type="pcre2">(?i)\\SharpHound\.exe$</field>
+    <description>Domain discovery collector filename observed</description>
+    <mitre><id>T1087.002</id></mitre>
+  </rule>
+
+  <rule id="110102" level="2">
+    <if_sid>60104</if_sid>
+    <field name="win.system.eventID" type="pcre2">^4771$</field>
+    <field name="win.eventdata.status" type="pcre2">(?i)^0x18$</field>
+    <field name="win.eventdata.ipAddress" type="pcre2">^(?:::ffff:)?192\.0\.2\.[0-9]+$</field>
+    <field name="win.eventdata.targetUserName" type="pcre2">.+</field>
+    <description>Kerberos pre-authentication failure from lab subnet</description>
+  </rule>
+
+  <rule id="110103" level="9" frequency="4" timeframe="60">
+    <if_sid>110102</if_sid>
+    <if_matched_sid>110102</if_matched_sid>
+    <same_field>win.eventdata.ipAddress</same_field>
+    <different_field>win.eventdata.targetUserName</different_field>
+    <description>Multiple Kerberos failures with changing account from one address</description>
+    <mitre><id>T1110.003</id></mitre>
+  </rule>
+
+  <rule id="110104" level="8">
+    <if_sid>60103</if_sid>
+    <field name="win.system.eventID" type="pcre2">^4768$</field>
+    <field name="win.eventdata.status" type="pcre2">(?i)^0x0$</field>
+    <field name="win.eventdata.preAuthType" type="pcre2">^0$</field>
+    <description>TGT issued without pre-authentication</description>
+    <mitre><id>T1558.004</id></mitre>
+  </rule>
+
+  <rule id="110105" level="7">
+    <if_sid>92651,60106</if_sid>
+    <field name="win.system.eventID" type="pcre2">^4769$</field>
+    <field name="win.eventdata.ticketEncryptionType" type="pcre2">(?i)^0x17$</field>
+    <field name="win.eventdata.serviceName" type="pcre2">(?i)^svc_report$</field>
+    <field name="win.eventdata.status" type="pcre2">(?i)^0x0$</field>
+    <description>RC4 service ticket issued for monitored service account</description>
+    <mitre><id>T1558.003</id></mitre>
+  </rule>
+
+  <rule id="110106" level="6">
+    <if_sid>61603</if_sid>
+    <field name="win.eventdata.image" type="pcre2">(?i)\\wsmprovhost\.exe$</field>
+    <description>WS-Management provider host started on endpoint</description>
+    <mitre><id>T1021.006</id></mitre>
+  </rule>
+
+  <rule id="110107" level="12">
+    <if_sid>60159</if_sid>
+    <field name="win.system.eventID" type="pcre2">^4728$</field>
+    <field name="win.eventdata.targetSid" type="pcre2">^S-1-5-21-\d+-\d+-\d+-512$</field>
+    <description>Member added to Domain Admins</description>
+    <mitre><id>T1098.007</id></mitre>
+  </rule>
+
+  <rule id="110108" level="6">
+    <if_sid>60109</if_sid>
+    <field name="win.system.eventID" type="pcre2">^4720$</field>
+    <field name="win.system.computer" type="pcre2">(?i)^DC01(?:\.corp\.test)?$</field>
+    <field name="win.eventdata.targetDomainName" type="pcre2">(?i)^CORP$</field>
+    <description>Domain account created on DC01</description>
+    <mitre><id>T1136.002</id></mitre>
+  </rule>
+</group>

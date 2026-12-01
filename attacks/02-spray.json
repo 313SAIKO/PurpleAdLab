@@ -1,0 +1,233 @@
+{
+  "kind": "synthetic-eventchannel-fixture",
+  "events": [
+    {
+      "expected": null,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4771",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_FAILURE",
+          "eventRecordID": "9003",
+          "systemTime": "2026-01-15T08:00:03.000Z"
+        },
+        "eventdata": {
+          "status": "0x18",
+          "targetUserName": "staff01",
+          "ipAddress": "192.0.2.51"
+        }
+      }
+    },
+    {
+      "expected": null,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4771",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_FAILURE",
+          "eventRecordID": "9004",
+          "systemTime": "2026-01-15T08:00:04.000Z"
+        },
+        "eventdata": {
+          "status": "0x18",
+          "targetUserName": "staff01",
+          "ipAddress": "192.0.2.51"
+        }
+      }
+    },
+    {
+      "expected": null,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4771",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_FAILURE",
+          "eventRecordID": "9005",
+          "systemTime": "2026-01-15T08:00:05.000Z"
+        },
+        "eventdata": {
+          "status": "0x18",
+          "targetUserName": "staff01",
+          "ipAddress": "192.0.2.51"
+        }
+      }
+    },
+    {
+      "expected": null,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4771",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_FAILURE",
+          "eventRecordID": "9006",
+          "systemTime": "2026-01-15T08:00:06.000Z"
+        },
+        "eventdata": {
+          "status": "0x18",
+          "targetUserName": "staff01",
+          "ipAddress": "192.0.2.51"
+        }
+      }
+    },
+    {
+      "expected": null,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4771",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_FAILURE",
+          "eventRecordID": "9007",
+          "systemTime": "2026-01-15T08:00:07.000Z"
+        },
+        "eventdata": {
+          "status": "0x18",
+          "targetUserName": "staff01",
+          "ipAddress": "192.0.2.52"
+        }
+      }
+    },
+    {
+      "expected": null,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4771",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_FAILURE",
+          "eventRecordID": "9008",
+          "systemTime": "2026-01-15T08:00:08.000Z"
+        },
+        "eventdata": {
+          "status": "0x18",
+          "targetUserName": "staff02",
+          "ipAddress": "192.0.2.53"
+        }
+      }
+    },
+    {
+      "expected": null,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4771",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_FAILURE",
+          "eventRecordID": "9009",
+          "systemTime": "2026-01-15T08:00:09.000Z"
+        },
+        "eventdata": {
+          "status": "0x18",
+          "targetUserName": "staff03",
+          "ipAddress": "192.0.2.54"
+        }
+      }
+    },
+    {
+      "expected": null,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4771",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_FAILURE",
+          "eventRecordID": "9010",
+          "systemTime": "2026-01-15T08:00:10.000Z"
+        },
+        "eventdata": {
+          "status": "0x18",
+          "targetUserName": "staff04",
+          "ipAddress": "192.0.2.55"
+        }
+      }
+    },
+    {
+      "expected": null,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4771",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_FAILURE",
+          "eventRecordID": "9011",
+          "systemTime": "2026-01-15T08:00:11.000Z"
+        },
+        "eventdata": {
+          "status": "0x18",
+          "targetUserName": "staff01",
+          "ipAddress": "192.0.2.50"
+        }
+      }
+    },
+    {
+      "expected": null,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4771",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_FAILURE",
+          "eventRecordID": "9012",
+          "systemTime": "2026-01-15T08:00:12.000Z"
+        },
+        "eventdata": {
+          "status": "0x18",
+          "targetUserName": "staff02",
+          "ipAddress": "192.0.2.50"
+        }
+      }
+    },
+    {
+      "expected": null,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4771",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_FAILURE",
+          "eventRecordID": "9013",
+          "systemTime": "2026-01-15T08:00:13.000Z"
+        },
+        "eventdata": {
+          "status": "0x18",
+          "targetUserName": "staff03",
+          "ipAddress": "192.0.2.50"
+        }
+      }
+    },
+    {
+      "expected": 110103,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4771",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_FAILURE",
+          "eventRecordID": "9014",
+          "systemTime": "2026-01-15T08:00:14.000Z"
+        },
+        "eventdata": {
+          "status": "0x18",
+          "targetUserName": "staff04",
+          "ipAddress": "192.0.2.50"
+        }
+      }
+    }
+  ]
+}

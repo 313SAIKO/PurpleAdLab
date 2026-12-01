@@ -1,0 +1,42 @@
+{
+  "kind": "synthetic-eventchannel-fixture",
+  "events": [
+    {
+      "expected": 110107,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4728",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_SUCCESS",
+          "eventRecordID": "9021",
+          "systemTime": "2026-01-15T08:00:21.000Z"
+        },
+        "eventdata": {
+          "targetSid": "S-1-5-21-111-222-333-512",
+          "targetUserName": "Domain Admins",
+          "memberSid": "S-1-5-21-111-222-333-1112"
+        }
+      }
+    },
+    {
+      "expected": null,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4728",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_SUCCESS",
+          "eventRecordID": "9022",
+          "systemTime": "2026-01-15T08:00:22.000Z"
+        },
+        "eventdata": {
+          "targetSid": "S-1-5-21-111-222-333-1600",
+          "targetUserName": "LabReaders"
+        }
+      }
+    }
+  ]
+}

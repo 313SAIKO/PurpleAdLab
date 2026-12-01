@@ -1,0 +1,40 @@
+{
+  "kind": "synthetic-eventchannel-fixture",
+  "events": [
+    {
+      "expected": 110106,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Sysmon",
+          "channel": "Microsoft-Windows-Sysmon/Operational",
+          "eventID": "1",
+          "computer": "CLIENT01.corp.test",
+          "severityValue": "INFORMATION",
+          "eventRecordID": "9019",
+          "systemTime": "2026-01-15T08:00:19.000Z"
+        },
+        "eventdata": {
+          "image": "C:\\Windows\\System32\\wsmprovhost.exe",
+          "user": "CORP\\staff02"
+        }
+      }
+    },
+    {
+      "expected": null,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Sysmon",
+          "channel": "Microsoft-Windows-Sysmon/Operational",
+          "eventID": "1",
+          "computer": "CLIENT01.corp.test",
+          "severityValue": "INFORMATION",
+          "eventRecordID": "9020",
+          "systemTime": "2026-01-15T08:00:20.000Z"
+        },
+        "eventdata": {
+          "image": "C:\\Windows\\System32\\svchost.exe"
+        }
+      }
+    }
+  ]
+}

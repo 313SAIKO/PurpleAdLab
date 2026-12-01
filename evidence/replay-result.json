@@ -1,0 +1,531 @@
+{
+  "source": "synthetic replay into isolated analysisd queue",
+  "cases": [
+    {
+      "case": "01-discovery",
+      "record": "9001",
+      "expected": 110101,
+      "archive_id": "1796131930.0",
+      "decoder": "windows_eventchannel",
+      "observed": 110101,
+      "pass": true,
+      "alert_id": "1796131930.0"
+    },
+    {
+      "case": "01-discovery",
+      "record": "9002",
+      "expected": null,
+      "archive_id": "1796131931.0",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "case": "02-spray",
+      "record": "9003",
+      "expected": null,
+      "archive_id": "1796131932.0",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "case": "02-spray",
+      "record": "9004",
+      "expected": null,
+      "archive_id": "1796131933.0",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "case": "02-spray",
+      "record": "9005",
+      "expected": null,
+      "archive_id": "1796131934.0",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "case": "02-spray",
+      "record": "9006",
+      "expected": null,
+      "archive_id": "1796131935.0",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "case": "02-spray",
+      "record": "9007",
+      "expected": null,
+      "archive_id": "1796131936.0",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "case": "02-spray",
+      "record": "9008",
+      "expected": null,
+      "archive_id": "1796131937.0",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "case": "02-spray",
+      "record": "9009",
+      "expected": null,
+      "archive_id": "1796131938.0",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "case": "02-spray",
+      "record": "9010",
+      "expected": null,
+      "archive_id": "1796131939.0",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "case": "02-spray",
+      "record": "9011",
+      "expected": null,
+      "archive_id": "1796131940.0",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "case": "02-spray",
+      "record": "9012",
+      "expected": null,
+      "archive_id": "1796131941.0",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "case": "02-spray",
+      "record": "9013",
+      "expected": null,
+      "archive_id": "1796131942.0",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "case": "02-spray",
+      "record": "9014",
+      "expected": 110103,
+      "archive_id": "1796131943.1061",
+      "decoder": "windows_eventchannel",
+      "observed": 110103,
+      "pass": true,
+      "alert_id": "1796131943.1061"
+    },
+    {
+      "case": "03-asrep",
+      "record": "9015",
+      "expected": 110104,
+      "archive_id": "1796131944.3368",
+      "decoder": "windows_eventchannel",
+      "observed": 110104,
+      "pass": true,
+      "alert_id": "1796131944.3368"
+    },
+    {
+      "case": "03-asrep",
+      "record": "9016",
+      "expected": null,
+      "archive_id": "1796131945.3368",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "case": "04-service-ticket",
+      "record": "9017",
+      "expected": 110105,
+      "archive_id": "1796131946.3368",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": false
+    },
+    {
+      "case": "04-service-ticket",
+      "record": "9018",
+      "expected": null,
+      "archive_id": "1796131947.3368",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "case": "05-remote-session",
+      "record": "9019",
+      "expected": 110106,
+      "archive_id": "1796131948.4465",
+      "decoder": "windows_eventchannel",
+      "observed": 110106,
+      "pass": true,
+      "alert_id": "1796131948.4465"
+    },
+    {
+      "case": "05-remote-session",
+      "record": "9020",
+      "expected": null,
+      "archive_id": "1796131949.5564",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "case": "06-privileged-group",
+      "record": "9021",
+      "expected": 110107,
+      "archive_id": "1796131950.6755",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": false
+    },
+    {
+      "case": "06-privileged-group",
+      "record": "9022",
+      "expected": null,
+      "archive_id": "1796131951.6755",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "case": "07-account",
+      "record": "9023",
+      "expected": 110108,
+      "archive_id": "1796131952.8158",
+      "decoder": "windows_eventchannel",
+      "observed": 110108,
+      "pass": true,
+      "alert_id": "1796131952.9475"
+    },
+    {
+      "case": "07-account",
+      "record": "9024",
+      "expected": null,
+      "archive_id": "1796131953.10570",
+      "decoder": "windows_eventchannel",
+      "observed": null,
+      "pass": true
+    }
+  ],
+  "custom_alerts": [
+    {
+      "timestamp": "2026-12-01T13:32:10.625+0000",
+      "rule": {
+        "level": 6,
+        "description": "Domain discovery collector filename observed",
+        "id": "110101",
+        "mitre": {
+          "id": [
+            "T1087.002"
+          ],
+          "tactic": [
+            "Discovery"
+          ],
+          "technique": [
+            "Domain Account"
+          ]
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "purple_ad_lab"
+        ]
+      },
+      "agent": {
+        "id": "000",
+        "name": "replay-wazuh"
+      },
+      "manager": {
+        "name": "replay-wazuh"
+      },
+      "id": "1796131930.0",
+      "full_log": "{\"win\":{\"system\":{\"providerName\":\"Microsoft-Windows-Sysmon\",\"eventID\":\"1\",\"level\":\"4\",\"keywords\":\"0x8000000000000000\",\"eventRecordID\":\"9001\",\"channel\":\"Microsoft-Windows-Sysmon/Operational\",\"computer\":\"CLIENT01.corp.test\",\"systemTime\":\"2026-01-15T08:00:01.000Z\",\"severityValue\":\"INFORMATION\",\"message\":\"\\\"Synthetic purple-ad-lab fixture\\\"\"},\"eventdata\":{\"image\":\"C:\\\\\\\\Lab\\\\\\\\SharpHound.exe\",\"user\":\"CORP\\\\\\\\staff01\"}}}",
+      "decoder": {
+        "name": "windows_eventchannel"
+      },
+      "data": {
+        "win": {
+          "system": {
+            "providerName": "Microsoft-Windows-Sysmon",
+            "eventID": "1",
+            "level": "4",
+            "keywords": "0x8000000000000000",
+            "eventRecordID": "9001",
+            "channel": "Microsoft-Windows-Sysmon/Operational",
+            "computer": "CLIENT01.corp.test",
+            "systemTime": "2026-01-15T08:00:01.000Z",
+            "severityValue": "INFORMATION",
+            "message": "\"Synthetic purple-ad-lab fixture\""
+          },
+          "eventdata": {
+            "image": "C:\\\\Lab\\\\SharpHound.exe",
+            "user": "CORP\\\\staff01"
+          }
+        }
+      },
+      "location": "EventChannel"
+    },
+    {
+      "timestamp": "2026-12-01T13:32:23.645+0000",
+      "rule": {
+        "level": 9,
+        "description": "Multiple Kerberos failures with changing account from one address",
+        "id": "110103",
+        "mitre": {
+          "id": [
+            "T1110.003"
+          ],
+          "tactic": [
+            "Credential Access"
+          ],
+          "technique": [
+            "Password Spraying"
+          ]
+        },
+        "frequency": 4,
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "purple_ad_lab"
+        ]
+      },
+      "agent": {
+        "id": "000",
+        "name": "replay-wazuh"
+      },
+      "manager": {
+        "name": "replay-wazuh"
+      },
+      "id": "1796131943.1061",
+      "previous_output": "{\"win\":{\"system\":{\"providerName\":\"Microsoft-Windows-Security-Auditing\",\"eventID\":\"4771\",\"level\":\"0\",\"keywords\":\"0x8010000000000000\",\"eventRecordID\":\"9013\",\"channel\":\"Security\",\"computer\":\"DC01.corp.test\",\"systemTime\":\"2026-01-15T08:00:13.000Z\",\"severityValue\":\"AUDIT_FAILURE\",\"message\":\"\\\"Synthetic purple-ad-lab fixture\\\"\"},\"eventdata\":{\"status\":\"0x18\",\"targetUserName\":\"staff03\",\"ipAddress\":\"192.0.2.50\"}}}\n{\"win\":{\"system\":{\"providerName\":\"Microsoft-Windows-Security-Auditing\",\"eventID\":\"4771\",\"level\":\"0\",\"keywords\":\"0x8010000000000000\",\"eventRecordID\":\"9012\",\"channel\":\"Security\",\"computer\":\"DC01.corp.test\",\"systemTime\":\"2026-01-15T08:00:12.000Z\",\"severityValue\":\"AUDIT_FAILURE\",\"message\":\"\\\"Synthetic purple-ad-lab fixture\\\"\"},\"eventdata\":{\"status\":\"0x18\",\"targetUserName\":\"staff02\",\"ipAddress\":\"192.0.2.50\"}}}\n{\"win\":{\"system\":{\"providerName\":\"Microsoft-Windows-Security-Auditing\",\"eventID\":\"4771\",\"level\":\"0\",\"keywords\":\"0x8010000000000000\",\"eventRecordID\":\"9011\",\"channel\":\"Security\",\"computer\":\"DC01.corp.test\",\"systemTime\":\"2026-01-15T08:00:11.000Z\",\"severityValue\":\"AUDIT_FAILURE\",\"message\":\"\\\"Synthetic purple-ad-lab fixture\\\"\"},\"eventdata\":{\"status\":\"0x18\",\"targetUserName\":\"staff01\",\"ipAddress\":\"192.0.2.50\"}}}",
+      "full_log": "{\"win\":{\"system\":{\"providerName\":\"Microsoft-Windows-Security-Auditing\",\"eventID\":\"4771\",\"level\":\"0\",\"keywords\":\"0x8010000000000000\",\"eventRecordID\":\"9014\",\"channel\":\"Security\",\"computer\":\"DC01.corp.test\",\"systemTime\":\"2026-01-15T08:00:14.000Z\",\"severityValue\":\"AUDIT_FAILURE\",\"message\":\"\\\"Synthetic purple-ad-lab fixture\\\"\"},\"eventdata\":{\"status\":\"0x18\",\"targetUserName\":\"staff04\",\"ipAddress\":\"192.0.2.50\"}}}",
+      "decoder": {
+        "name": "windows_eventchannel"
+      },
+      "data": {
+        "win": {
+          "system": {
+            "providerName": "Microsoft-Windows-Security-Auditing",
+            "eventID": "4771",
+            "level": "0",
+            "keywords": "0x8010000000000000",
+            "eventRecordID": "9014",
+            "channel": "Security",
+            "computer": "DC01.corp.test",
+            "systemTime": "2026-01-15T08:00:14.000Z",
+            "severityValue": "AUDIT_FAILURE",
+            "message": "\"Synthetic purple-ad-lab fixture\""
+          },
+          "eventdata": {
+            "status": "0x18",
+            "targetUserName": "staff04",
+            "ipAddress": "192.0.2.50"
+          }
+        }
+      },
+      "location": "EventChannel"
+    },
+    {
+      "timestamp": "2026-12-01T13:32:24.655+0000",
+      "rule": {
+        "level": 8,
+        "description": "TGT issued without pre-authentication",
+        "id": "110104",
+        "mitre": {
+          "id": [
+            "T1558.004"
+          ],
+          "tactic": [
+            "Credential Access"
+          ],
+          "technique": [
+            "AS-REP Roasting"
+          ]
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "purple_ad_lab"
+        ]
+      },
+      "agent": {
+        "id": "000",
+        "name": "replay-wazuh"
+      },
+      "manager": {
+        "name": "replay-wazuh"
+      },
+      "id": "1796131944.3368",
+      "full_log": "{\"win\":{\"system\":{\"providerName\":\"Microsoft-Windows-Security-Auditing\",\"eventID\":\"4768\",\"level\":\"0\",\"keywords\":\"0x8020000000000000\",\"eventRecordID\":\"9015\",\"channel\":\"Security\",\"computer\":\"DC01.corp.test\",\"systemTime\":\"2026-01-15T08:00:15.000Z\",\"severityValue\":\"AUDIT_SUCCESS\",\"message\":\"\\\"Synthetic purple-ad-lab fixture\\\"\"},\"eventdata\":{\"preAuthType\":\"0\",\"status\":\"0x0\",\"targetUserName\":\"staff07\",\"ipAddress\":\"192.0.2.50\"}}}",
+      "decoder": {
+        "name": "windows_eventchannel"
+      },
+      "data": {
+        "win": {
+          "system": {
+            "providerName": "Microsoft-Windows-Security-Auditing",
+            "eventID": "4768",
+            "level": "0",
+            "keywords": "0x8020000000000000",
+            "eventRecordID": "9015",
+            "channel": "Security",
+            "computer": "DC01.corp.test",
+            "systemTime": "2026-01-15T08:00:15.000Z",
+            "severityValue": "AUDIT_SUCCESS",
+            "message": "\"Synthetic purple-ad-lab fixture\""
+          },
+          "eventdata": {
+            "preAuthType": "0",
+            "status": "0x0",
+            "targetUserName": "staff07",
+            "ipAddress": "192.0.2.50"
+          }
+        }
+      },
+      "location": "EventChannel"
+    },
+    {
+      "timestamp": "2026-12-01T13:32:28.692+0000",
+      "rule": {
+        "level": 6,
+        "description": "WS-Management provider host started on endpoint",
+        "id": "110106",
+        "mitre": {
+          "id": [
+            "T1021.006"
+          ],
+          "tactic": [
+            "Lateral Movement"
+          ],
+          "technique": [
+            "Windows Remote Management"
+          ]
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "purple_ad_lab"
+        ]
+      },
+      "agent": {
+        "id": "000",
+        "name": "replay-wazuh"
+      },
+      "manager": {
+        "name": "replay-wazuh"
+      },
+      "id": "1796131948.4465",
+      "full_log": "{\"win\":{\"system\":{\"providerName\":\"Microsoft-Windows-Sysmon\",\"eventID\":\"1\",\"level\":\"4\",\"keywords\":\"0x8000000000000000\",\"eventRecordID\":\"9019\",\"channel\":\"Microsoft-Windows-Sysmon/Operational\",\"computer\":\"CLIENT01.corp.test\",\"systemTime\":\"2026-01-15T08:00:19.000Z\",\"severityValue\":\"INFORMATION\",\"message\":\"\\\"Synthetic purple-ad-lab fixture\\\"\"},\"eventdata\":{\"image\":\"C:\\\\\\\\Windows\\\\\\\\System32\\\\\\\\wsmprovhost.exe\",\"user\":\"CORP\\\\\\\\staff02\"}}}",
+      "decoder": {
+        "name": "windows_eventchannel"
+      },
+      "data": {
+        "win": {
+          "system": {
+            "providerName": "Microsoft-Windows-Sysmon",
+            "eventID": "1",
+            "level": "4",
+            "keywords": "0x8000000000000000",
+            "eventRecordID": "9019",
+            "channel": "Microsoft-Windows-Sysmon/Operational",
+            "computer": "CLIENT01.corp.test",
+            "systemTime": "2026-01-15T08:00:19.000Z",
+            "severityValue": "INFORMATION",
+            "message": "\"Synthetic purple-ad-lab fixture\""
+          },
+          "eventdata": {
+            "image": "C:\\\\Windows\\\\System32\\\\wsmprovhost.exe",
+            "user": "CORP\\\\staff02"
+          }
+        }
+      },
+      "location": "EventChannel"
+    },
+    {
+      "timestamp": "2026-12-01T13:32:32.629+0000",
+      "rule": {
+        "level": 6,
+        "description": "Domain account created on DC01",
+        "id": "110108",
+        "mitre": {
+          "id": [
+            "T1136.002"
+          ],
+          "tactic": [
+            "Persistence"
+          ],
+          "technique": [
+            "Domain Account"
+          ]
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "purple_ad_lab"
+        ]
+      },
+      "agent": {
+        "id": "000",
+        "name": "replay-wazuh"
+      },
+      "manager": {
+        "name": "replay-wazuh"
+      },
+      "id": "1796131952.9475",
+      "full_log": "{\"win\":{\"system\":{\"providerName\":\"Microsoft-Windows-Security-Auditing\",\"eventID\":\"4720\",\"level\":\"0\",\"keywords\":\"0x8020000000000000\",\"eventRecordID\":\"9023\",\"channel\":\"Security\",\"computer\":\"DC01.corp.test\",\"systemTime\":\"2026-01-15T08:00:23.000Z\",\"severityValue\":\"AUDIT_SUCCESS\",\"message\":\"\\\"Synthetic purple-ad-lab fixture\\\"\"},\"eventdata\":{\"targetDomainName\":\"CORP\",\"targetUserName\":\"lab-audit-probe\",\"subjectUserName\":\"LabOperator\"}}}",
+      "decoder": {
+        "name": "windows_eventchannel"
+      },
+      "data": {
+        "win": {
+          "system": {
+            "providerName": "Microsoft-Windows-Security-Auditing",
+            "eventID": "4720",
+            "level": "0",
+            "keywords": "0x8020000000000000",
+            "eventRecordID": "9023",
+            "channel": "Security",
+            "computer": "DC01.corp.test",
+            "systemTime": "2026-01-15T08:00:23.000Z",
+            "severityValue": "AUDIT_SUCCESS",
+            "message": "\"Synthetic purple-ad-lab fixture\""
+          },
+          "eventdata": {
+            "targetDomainName": "CORP",
+            "targetUserName": "lab-audit-probe",
+            "subjectUserName": "LabOperator"
+          }
+        }
+      },
+      "location": "EventChannel"
+    }
+  ],
+  "image": "wazuh/wazuh-manager:4.14.11",
+  "finished_utc": "2026-12-01T13:32:36.757914+00:00",
+  "sha256": {
+    "detection/purple_ad.xml": "94f38294a7805159829a8c923a8cfcb47f051f8f6c0a8d8760e6fa668d8cec1a",
+    "attacks/01-discovery.json": "c611e7c9a2dea638db34726494ff44bd929214b9a265991dd0df1b0cb509a8d4",
+    "attacks/02-spray.json": "a1a1a1926599894c949d3be407c16bf6e89bd76aabfcff8de8d153800f248149",
+    "attacks/03-asrep.json": "9e934625117286752258123e2cd1eecdff5c380c86197290a86f4090e87eb148",
+    "attacks/04-service-ticket.json": "de7b5f7058472a7439e73ca92f315331d78a01a5eba7615dd31c99cc616d24e5",
+    "attacks/05-remote-session.json": "e1535794bddae811c1a0ee773961da0dca028fc4542c0b95e60530c9c7c6cb32",
+    "attacks/06-privileged-group.json": "a2b440600ef6b89335f3da5f3aaec18ff3ada0dce67b07f877de75a8ade500cd",
+    "attacks/07-account.json": "822ac649b4f116980fe3a65f73890c5f325f9762f5e56db6c574a42aeb14b96e"
+  }
+}

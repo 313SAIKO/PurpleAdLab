@@ -1,0 +1,10 @@
+__pycache__/
+media/
+state/
+evidence/live-raw/
+*.iso
+*.ova
+*.vdi
+*.msi
+*.deb
+*.evtx

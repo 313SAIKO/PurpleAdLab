@@ -1,0 +1,45 @@
+{
+  "kind": "synthetic-eventchannel-fixture",
+  "events": [
+    {
+      "expected": 110104,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4768",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_SUCCESS",
+          "eventRecordID": "9015",
+          "systemTime": "2026-01-15T08:00:15.000Z"
+        },
+        "eventdata": {
+          "preAuthType": "0",
+          "status": "0x0",
+          "targetUserName": "staff07",
+          "ipAddress": "192.0.2.50"
+        }
+      }
+    },
+    {
+      "expected": null,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4768",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_SUCCESS",
+          "eventRecordID": "9016",
+          "systemTime": "2026-01-15T08:00:16.000Z"
+        },
+        "eventdata": {
+          "preAuthType": "2",
+          "status": "0x0",
+          "targetUserName": "staff07",
+          "ipAddress": "192.0.2.50"
+        }
+      }
+    }
+  ]
+}

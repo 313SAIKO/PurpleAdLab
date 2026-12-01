@@ -1,0 +1,45 @@
+{
+  "kind": "synthetic-eventchannel-fixture",
+  "events": [
+    {
+      "expected": 110105,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4769",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_SUCCESS",
+          "eventRecordID": "9017",
+          "systemTime": "2026-01-15T08:00:17.000Z"
+        },
+        "eventdata": {
+          "serviceName": "svc_report",
+          "ticketEncryptionType": "0x17",
+          "status": "0x0",
+          "ipAddress": "192.0.2.50"
+        }
+      }
+    },
+    {
+      "expected": null,
+      "win": {
+        "system": {
+          "providerName": "Microsoft-Windows-Security-Auditing",
+          "channel": "Security",
+          "eventID": "4769",
+          "computer": "DC01.corp.test",
+          "severityValue": "AUDIT_SUCCESS",
+          "eventRecordID": "9018",
+          "systemTime": "2026-01-15T08:00:18.000Z"
+        },
+        "eventdata": {
+          "serviceName": "svc_report",
+          "ticketEncryptionType": "0x12",
+          "status": "0x0",
+          "ipAddress": "192.0.2.50"
+        }
+      }
+    }
+  ]
+}
