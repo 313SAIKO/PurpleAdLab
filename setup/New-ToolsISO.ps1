@@ -12,7 +12,7 @@ foreach ($name in 'Sysmon64.exe','wazuh-agent.msi','wazuh-agent.deb') {
     if (Test-Path -LiteralPath $src -PathType Leaf) {
         Copy-Item -LiteralPath $src -Destination $dest.FullName
     } elseif ($name -eq 'wazuh-agent.deb') {
-        Write-Warning "ข้าม $name (ไม่พบ) จำเป็นเฉพาะ ATTACKER/Kali ข้ามได้ใน Stage-1 ที่ใช้แค่ Windows"
+        Write-Warning "Skipping $name (not found); only needed by the ATTACKER (Kali) VM, so Stage-1 Windows-only runs omit it"
     } else {
         throw "Missing required package: $src"
     }
