@@ -20,7 +20,7 @@
 
 📄 [รายงานฉบับเต็ม (ไทย)](docs/ad-lab.md) · 🏗️ [สถาปัตยกรรม + ผังเครือข่าย](docs/architecture.md) · 🧪 [หลักฐาน JSON](evidence/replay-verified.json) · 🖥️ [runbook รัน VM จริง](docs/live-run.md)
 
-> **ขอบเขตปัจจุบัน (ซื่อสัตย์):** ผลที่ยืนยันแล้วมาจาก replay เข้า Wazuh 4.14.11 จริง (decoder + rules จริง) ส่วนการรันบน Windows VM ผ่าน agent แบบ end-to-end ยังเป็นงานถัดไป ดู [docs/live-run.md](docs/live-run.md)
+> **ขอบเขตปัจจุบัน (ซื่อสัตย์):** การตรวจจับ 7 สถานการณ์ยืนยันด้วย replay เข้า Wazuh 4.14.11 จริง (decoder + rules จริง) **และยืนยัน pipeline end-to-end บน VM จริงได้ 1 กรณี** — live probe 4720 บน DC01 → Wazuh agent (id 001) → rule 110108 → alert บน manager จริง ([หลักฐาน](evidence/live-probe-4720.json)) ส่วนการยิง exploit จริงของ case 01-06 ยังไม่ได้ทำ ดู [docs/live-run.md](docs/live-run.md)
 
 ---
 

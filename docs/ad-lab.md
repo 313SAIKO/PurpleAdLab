@@ -12,7 +12,8 @@
 | ATT&CK sub-techniques ที่ map | 7 | นับ ID ไม่ซ้ำของกฎที่แจ้งเตือน |
 | กรณีที่ positive fixture ไม่สร้าง custom alert | 2/7 รอบแรก → 0/7 รอบสุดท้าย | รอบแรกพลาด 4769 และ 4728 |
 | ขั้นที่ข้อมูลบน DC มองไม่เห็นโดยตรง | 1 ที่ระบุชัด | Offline password cracking ในข้อ 4 อยู่นอกจุดเก็บ log |
-| สถานการณ์โจมตีที่รันบน Windows จริง / ยืนยันผล end-to-end | 0 / 0 | ทั้ง 7 สถานการณ์ยังไม่ได้ทดสอบจาก Windows VM ผ่าน agent |
+| การโจมตีที่รันบน Windows จริง (Rubeus/BloodHound ฯลฯ) | 0 / 7 | ทั้ง 7 สถานการณ์ยังเป็น replay ไม่ได้ยิง exploit จริง |
+| ยืนยัน pipeline end-to-end ด้วย live probe (ไม่ใช่การโจมตี) | **1 กรณี** | 4720 บน DC01 จริง → agent 001 → rule 110108 → alert `1796185373.3193363` ([หลักฐาน](../evidence/live-probe-4720.json)) |
 
 หลักฐานรอบสุดท้ายมี `agent.id=000` จาก manager ชื่อ `replay-wazuh` ทุก alert ในภาพจับคู่กับ JSON ได้ด้วย `id` ส่วน `rule.id` เป็นเลขของกฎซึ่งซ้ำข้ามรอบได้ [รอบแรก](../evidence/replay-result.json) · [ผลรอบสุดท้ายและ raw alerts](../evidence/replay-verified.json) · [ภาพ Dashboard](../evidence/replay-dashboard.png)
 
@@ -84,7 +85,7 @@ ATT&CK mapping บอกพฤติกรรมที่กฎช่วยส�
 
 ## 6. ข้อจำกัดของแล็บ
 
-- สภาพแวดล้อมที่ใช้สร้างพอร์ตมี Docker และ image ที่ต้องใช้ แต่ไม่พบ VirtualBox หรือ installation media ใน workspace จึงยังไม่มี EVTX, XML หรือ alert จาก Windows agent จริง
+- สร้างแล็บ VM จริงแล้ว (DC01 Windows Server 2022 Core เป็น DC ของ corp.test + WAZUH OVA) และยืนยัน pipeline end-to-end ได้ **1 กรณี** คือ live probe 4720 → Wazuh agent (id 001) → rule 110108 → alert บน manager จริง ([หลักฐาน](../evidence/live-probe-4720.json)) ส่วน CLIENT01/ATTACKER และการโจมตีจริง (Kerberoast/AS-REP/spray crack) ยังไม่ได้ทำ จึงยังไม่มีหลักฐาน end-to-end ของ case 01-06
 - รอบ replay ส่งข้อความที่มี Windows Event XML เข้า manager โดยตรง การนำ alert JSON เข้า replay index ทำแยกจาก Filebeat ผลนี้จึงยังใช้วัด agent delivery, indexing latency หรืออัตรา log สูญหายของ VM ไม่ได้
 - Fixtures มีข้อมูลขั้นต่ำสำหรับตรวจเงื่อนไขและมี control จำนวนจำกัด ผล 24/24 เป็น regression test ของตัวอย่างที่กำหนด ยังไม่มี production baseline สำหรับวัด precision, recall หรือ false positives ต่อวัน
 - มี DC เดียวและ subnet เดียว ข้อ 6 ยังไม่มีหลักฐานการได้สิทธิ์ Domain Admin ส่วนข้อ 7 ยังไม่มีหลักฐานว่าบัญชีเคยถูกใช้เพื่อคงสิทธิ์

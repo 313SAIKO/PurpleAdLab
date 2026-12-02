@@ -1,0 +1,34 @@
+{
+  "source": "live Windows VM (DC01) via Wazuh agent — end-to-end, not replay",
+  "run_utc": "2026-12-02T04:22:49Z",
+  "environment": {
+    "dc": "DC01.corp.test (Windows Server 2022 Standard Evaluation, Server Core)",
+    "manager": "Wazuh 4.14.11 OVA at 192.0.2.30",
+    "agent": {"id": "001", "name": "DC01"},
+    "network": "VirtualBox internal network PurpleAD-Offline, no gateway"
+  },
+  "probe": {
+    "action": "created a disabled AD account (Invoke-LiveProbe.ps1)",
+    "computer": "DC01.corp.test",
+    "channel": "Security",
+    "event_id": 4720,
+    "record": 2200,
+    "target": "probe-d74a0d2fe4",
+    "event_utc": "2026-12-02T04:22:49.1721881Z"
+  },
+  "alert": {
+    "id": "1796185373.3193363",
+    "rule_id": "110108",
+    "rule_level": 6,
+    "agent_id": "001",
+    "agent_name": "DC01",
+    "manager_utc": "2026-12-02T04:22:53.149+0000",
+    "mitre": "T1136.002"
+  },
+  "verification": "export-live.py matched channel + source machine + event ID + record + account together; agent.id=001 (not 000) confirms the event traveled through the real Wazuh agent on DC01, not a local replay into analysisd",
+  "screenshots": [
+    "evidence/live-probe-4720-source.png  (DC01: Invoke-LiveProbe output with record 2200)",
+    "evidence/live-probe-4720-verify.png  (WAZUH: agent 001 Active + rule 110108 alert fields)"
+  ],
+  "note": "Record ID and account are from a live run; alert ID and timestamps change every run. Re-run to regenerate. This proves one case (4720 / rule 110108) end-to-end; cases 01-06 remain synthetic replay (see docs/ad-lab.md)."
+}
